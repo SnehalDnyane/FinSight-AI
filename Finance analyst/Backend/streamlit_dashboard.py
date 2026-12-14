@@ -581,16 +581,13 @@
 # # STEP 2: CLEAN FILE PATHS
 # # Change BASE_PATH to your actual folder
 # # ════════════════════════════════════════════════════════════
-# BASE_PATH = "D:/Finance analyst/Dataset/"
+from pathlib import Path
 
-# def get_path(filename):
-#     import os
-#     if os.path.exists(filename):
-#         return filename
-#     full = BASE_PATH + filename
-#     if os.path.exists(full):
-#         return full
-#     return filename
+BASE_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = BASE_DIR / "Dataset"
+
+def get_path(filename):
+    return str(DATA_DIR / filename)
 
 # # ════════════════════════════════════════════════════════════
 # # PAGE CONFIG
