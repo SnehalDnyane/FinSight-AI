@@ -1,0 +1,7 @@
+Metric,LSTM,ARIMA
+MAE (₹),806,"5,614"
+RMSE (₹),991,"5,628"
+MAPE (%),6319.92,14.20
+Accuracy (%),-6219.92,85.80
+Data Used,Daily (365 rows),Monthly (12 rows)
+Best For,Short-term (daily),Medium-term (monthly)

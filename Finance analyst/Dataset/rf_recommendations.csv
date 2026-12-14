@@ -1,0 +1,13 @@
+Month,Sales,MoM_Growth_%,Actual_Label,Recommended_Action,Confidence_%
+Jan 2023,35450,0.0,Maintain,Maintain,55.8
+Feb 2023,44060,24.3,Increase Stock,Increase Stock,83.5
+Mar 2023,28990,-34.2,Reduce Cost,Reduce Cost,88.8
+Apr 2023,33870,16.8,Increase Stock,Increase Stock,68.6
+May 2023,53150,56.9,Increase Stock,Increase Stock,92.1
+Jun 2023,36715,-30.9,Reduce Cost,Reduce Cost,71.8
+Jul 2023,35465,-3.4,Run Promotion,Run Promotion,58.6
+Aug 2023,36960,4.2,Maintain,Maintain,59.2
+Sep 2023,23620,-36.1,Reduce Cost,Reduce Cost,86.6
+Oct 2023,46580,97.2,Increase Stock,Increase Stock,87.2
+Nov 2023,34920,-25.0,Reduce Cost,Reduce Cost,78.6
+Dec 2023,44690,28.0,Increase Stock,Increase Stock,88.3

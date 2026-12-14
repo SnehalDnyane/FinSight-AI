@@ -1,0 +1,15 @@
+
+RETAIL BUSINESS REPORT
+----------------------
+Total Revenue: ₹454,470
+
+Top Category: Electronics
+Best Month: May
+
+KEY DECISION:
+ARIMA selected as final model due to stable forecasts.
+
+RECOMMENDATIONS:
+- Increase Electronics inventory
+- Target Age 46-55
+- Focus on peak months: Feb, May, Oct, Dec
